@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "env": {
+    "CHRONICLE_DATA_DIR": "/tmp/.chronicle"
+  }
+}
